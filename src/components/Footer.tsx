@@ -92,14 +92,14 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <span className="text-muted-foreground">
-                  Av. Principal, 1234<br />
-                  Centro - São Paulo/SP
+                  Av. Coelho e Campus, 782<br />
+                  Aracaju - Sergipe
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
-                <a href="tel:+5511999999999" className="text-muted-foreground hover:text-primary transition-colors">
-                  (11) 99999-9999
+                <a href="tel:+5579999018702" className="text-muted-foreground hover:text-primary transition-colors">
+                  (79) 99901-8702
                 </a>
               </li>
               <li className="flex items-center gap-3">

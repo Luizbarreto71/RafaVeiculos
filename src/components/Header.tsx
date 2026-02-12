@@ -104,11 +104,11 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:+5511999999999"
+              href="tel:+5579999018702"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
             >
               <Phone className="w-4 h-4" />
-              <span className="text-sm">(11) 99999-9999</span>
+              <span className="text-sm">(79) 99901-8702</span>
             </a>
             <Link to="/catalogo" className="btn-gold text-sm px-6 py-2.5">
               Ver Catálogo
@@ -149,11 +149,11 @@ const Header = () => {
               ))}
               <div className="pt-4 border-t border-white/10">
                 <a
-                  href="tel:+5511999999999"
+                  href="tel:+5579999018702"
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors mb-4"
                 >
                   <Phone className="w-5 h-5" />
-                  <span>(11) 99999-9999</span>
+                  <span>(79) 99901-8702</span>
                 </a>
                 <Link
                   to="/catalogo"

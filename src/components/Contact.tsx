@@ -28,14 +28,14 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Endereço',
-      content: 'Av. Principal, 1234 - Centro',
-      subContent: 'São Paulo - SP',
+      content: 'Av. Coelho e Campus, 782',
+      subContent: 'Aracaju, Sergipe',
     },
     {
       icon: Phone,
       title: 'Telefone',
-      content: '(11) 99999-9999',
-      subContent: '(11) 3333-3333',
+      content: '(79) 99901-8702',
+      subContent: '',
     },
     {
       icon: Mail,
@@ -96,7 +96,7 @@ const Contact = () => {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20veículos."
+              href="https://wa.me/5579999018702?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20veículos."
               target="_blank"
               rel="noopener noreferrer"
               className="glass-card p-6 flex items-center gap-4 border-emerald-500/30 hover:border-emerald-500/50 transition-all group"
